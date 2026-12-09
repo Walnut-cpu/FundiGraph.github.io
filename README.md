@@ -1,4 +1,4 @@
-# FundiGraph
+# FundiGraph: A domain-specific knowledge graph for rare retinal diseases
 FundiGraph is a retinal disease knowledge graph constructed based on a large language model, covering 13 categories and 739 types of eye diseases, including both common and rare retinal diseases.
 
 22 tyepes of entities: Disease, Synonym, Staging and Typing, Anatomical Location, Examination, Symptom, Physical Sign, OCT Sign, Gene, Differential Diagnosis, Complication, Etiology, Related Disease, Age of Onset, High-Risk Population, Medical History, as well as treatment-related entities (General Treatment, Drug, Drug Usage, Surgery, Indications, and Contraindications). 

@@ -3,7 +3,7 @@ FundiGraph is a retinal disease knowledge graph constructed based on a large lan
 
 22 tyepes of entities: Disease, Synonym, Staging and Typing, Anatomical Location, Examination, Symptom, Physical Sign, OCT Sign, Gene, Differential Diagnosis, Complication, Etiology, Related Disease, Age of Onset, High-Risk Population, Medical History, as well as treatment-related entities (General Treatment, Drug, Drug Usage, Surgery, Indications, and Contraindications). 
 
-17 types of relations: Contain, Same as, Classified as, Located in, Requires examination, Has OCT sign, Has symptom, Has physical sign, Related gene, Needs distinguished from, May cause, Caused by, Related to, Onset during, Affects population, and Related history), forming a rich relational network of 42,532 semantic triples.
+19 types of relations: Contain, Same as, Classified as, Located in, Requires examination, Has OCT sign, Has symptom, Has physical sign, Related gene, Needs distinguished from, May cause, Caused by, Related to, Treated with, Be appropriate for, Need to exclude, Onset during, Affects population and Related history, forming a rich relational network of 42,289 semantic triples.
 
 ## FundiGraph data
 * FundiGraph.xlsx
